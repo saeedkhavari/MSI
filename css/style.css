@@ -1,7 +1,25 @@
-*{
-    margin: 0 !important;
-    padding: 0 !important;
-    box-sizing: border-box !important;
-    text-decoration: none !important;
-    list-style: none !important;
+* {
+  margin: 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+  text-decoration: none !important;
+  list-style: none !important;
+}
+
+@media only screen and (max-width: 992px) {
+  .show {
+    height: calc(100vh - 100px) !important;
+    padding: 4% 8px !important;
+    border-top: 1px solid black;
+  }
+  .nav-item{
+    width: 100% !important;
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+  }
+  .nav-item > a{
+    color: black !important;
+  }
+
 }
