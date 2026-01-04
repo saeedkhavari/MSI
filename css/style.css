@@ -72,8 +72,23 @@
 .footer-lists-main ul li:hover a{
   border-bottom: 1px solid black;
 }
+.accordion{
+  background-color: #dadcde !important;
+}
+.accordion-button:not(.collapsed){
+  background-color: #dadcde;
+  box-shadow: none !important;
+}
+.accordion-button{
+  background-color: #dadcde;
+  box-shadow: none !important;
+}
+.accordion-body,.accordion-item{
+  background-color: #dadcde !important;
+}
+
 @media only screen and (max-width: 992px) {
-  .show {
+  .show-submenu {
     height: calc(100vh - 100px) !important;
     padding: 4% 8px !important;
     border-top: 1px solid black;
