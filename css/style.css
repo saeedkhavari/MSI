@@ -11,6 +11,21 @@
 .main-slider img{
     object-position: center;
 }
+.card img, .card > .card-body{
+    transition: all 0.5s;
+}
+.card:hover img{
+    transform: scale(1.05);
+}
+.card-body:hover{
+    background-color: rgba(0, 0, 0, 0.2);
+}
+.card:hover{
+    cursor: pointer;
+}
+.banner:hover{
+    cursor: pointer;
+}
 @media only screen and (max-width: 992px) {
   .show {
     height: calc(100vh - 100px) !important;
