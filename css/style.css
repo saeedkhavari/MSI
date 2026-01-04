@@ -61,6 +61,14 @@
 .team-card:hover > .team-card-des p{
   color: white !important;
 }
+.footer-socials > ul:first-child li a:hover{
+  background-color: white !important;
+  cursor: pointer;
+}
+.footer-socials >ul:last-child:hover li:last-child{
+  border-bottom: 1px solid black;
+  cursor: pointer;
+}
 @media only screen and (max-width: 992px) {
   .show {
     height: calc(100vh - 100px) !important;
