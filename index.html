@@ -21,7 +21,7 @@
     <header>
       <!-- start nav section  -->
       <nav class="navbar navbar-expand-lg bg-white px-md-2 px-xl-5">
-        <div class="container-fluid py-3 px-md-2 px-xl-5">
+        <div class="container-fluid px-md-2 px-xl-5">
           <button
             class="navbar-toggler"
             type="button"
@@ -53,7 +53,7 @@
             >
               <li class="nav-item">
                 <a
-                  class="nav-link active fs-5 fw-bold text-secondary"
+                  class="nav-link active fs-5 fw-bold text-secondary p-0"
                   aria-current="page"
                   href="#"
                   >Products</a
@@ -63,7 +63,7 @@
                 ></i>
               </li>
               <li class="nav-item">
-                <a class="nav-link fs-5 fw-bold text-secondary" href="#"
+                <a class="nav-link fs-5 fw-bold text-secondary p-0" href="#"
                   >AIoT Solutions</a
                 >
                 <i
@@ -71,7 +71,7 @@
                 ></i>
               </li>
               <li class="nav-item">
-                <a class="nav-link fs-5 fw-bold text-secondary" href="#"
+                <a class="nav-link fs-5 fw-bold text-secondary p-0" href="#"
                   >Business</a
                 >
                 <i
@@ -79,7 +79,7 @@
                 ></i>
               </li>
               <li class="nav-item">
-                <a class="nav-link fs-5 fw-bold text-secondary" href="#"
+                <a class="nav-link fs-5 fw-bold text-secondary p-0" href="#"
                   >Community</a
                 >
                 <i
@@ -87,7 +87,7 @@
                 ></i>
               </li>
               <li class="nav-item">
-                <a class="nav-link fs-5 fw-bold text-secondary" href="#"
+                <a class="nav-link fs-5 fw-bold text-secondary p-0" href="#"
                   >What's New</a
                 >
                 <i
@@ -95,7 +95,7 @@
                 ></i>
               </li>
               <li class="nav-item">
-                <a class="nav-link fs-5 fw-bold text-secondary" href="#"
+                <a class="nav-link fs-5 fw-bold text-secondary p-0" href="#"
                   >Support</a
                 >
                 <i
@@ -103,7 +103,7 @@
                 ></i>
               </li>
             </ul>
-            <ul class="d-none d-lg-flex align-items-center gap-3">
+            <ul class="d-none d-lg-flex align-items-center gap-3 my-0">
               <li>
                 <i class="bx bx-user fs-4 text-secondary"></i>
               </li>
@@ -119,10 +119,76 @@
       </nav>
       <!-- end nav section -->
       <!-- start slider section  -->
-      <div class="main-slider"></div>
+      <section class="w-100">
+        <div id="carouselExampleIndicators" class="carousel slide main-slider">
+          <div class="carousel-indicators">
+            <button
+              type="button"
+              data-bs-target="#carouselExampleIndicators"
+              data-bs-slide-to="0"
+              class="active"
+              aria-current="true"
+              aria-label="Slide 1"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#carouselExampleIndicators"
+              data-bs-slide-to="1"
+              aria-label="Slide 2"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#carouselExampleIndicators"
+              data-bs-slide-to="2"
+              aria-label="Slide 3"
+            ></button>
+          </div>
+          <div class="carousel-inner h-100">
+            <div class="carousel-item active h-100">
+              <img
+                src="assets/images/imgi_31_banner_174651238872fbc7dec1787c3022c69ba1dea74909.jpg"
+                class="d-block w-100 object-fit-cover h-100"
+                alt="..."
+              />
+            </div>
+            <div class="carousel-item h-100">
+              <img
+                src="assets/images/imgi_32_banner_1755066828d392cf577ca3b9f5dec26321e1becc75.jpg"
+                class="d-block w-100 object-fit-cover h-100"
+                alt="..."
+              />
+            </div>
+            <div class="carousel-item h-100">
+              <img
+                src="assets/images/imgi_33_banner_17664807777d33bb1689e95a81388858f9b3ef9f67.jpg"
+                class="d-block w-100 object-fit-cover h-100"
+                alt="..."
+              />
+            </div>
+          </div>
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </section>
       <!-- end slider section  -->
       <!-- start swiper section  -->
-      <div class="swiper"></div>
+
       <!-- end swiper section  -->
     </header>
     <!-- end header section  -->
