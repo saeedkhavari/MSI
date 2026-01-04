@@ -39,6 +39,9 @@
   transform: scale(1.1);
   cursor: pointer;
 }
+.item-icon{
+  font-size: 56px;
+}
 @media only screen and (max-width: 992px) {
   .show {
     height: calc(100vh - 100px) !important;
