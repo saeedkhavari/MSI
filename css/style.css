@@ -32,6 +32,13 @@
 .main-card{
     min-height: 600px !important;
 }
+.items img{
+  transition: all 0.5s;
+}
+.items img:hover{
+  transform: scale(1.1);
+  cursor: pointer;
+}
 @media only screen and (max-width: 992px) {
   .show {
     height: calc(100vh - 100px) !important;
