@@ -29,4 +29,10 @@
   .main-slider {
     height: 120vh !important;
   }
+  .card{
+    height: 420px !important;
+  }
+  .card > img{
+    height: 80% !important;
+  }
 }
