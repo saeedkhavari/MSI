@@ -42,6 +42,18 @@
 .item-icon{
   font-size: 56px;
 }
+.items-options > .row > div:hover{
+  cursor: pointer;
+}
+.items-options > .row > div:hover span{
+  border-bottom: 1px solid black;
+}
+.team-card{
+  min-height: 160px;
+}
+.team-card:hover img{
+  transform: none !important;
+}
 @media only screen and (max-width: 992px) {
   .show {
     height: calc(100vh - 100px) !important;
