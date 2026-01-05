@@ -8,85 +8,92 @@
 .main-slider {
   height: 450px;
 }
-.main-slider img{
-    object-position: center;
+.main-slider img {
+  object-position: center;
 }
-.card img, .card > .card-body{
-    transition: all 0.5s;
-}
-.card:hover img{
-    transform: scale(1.05);
-}
-.card-body:hover{
-    background-color: rgba(0, 0, 0, 0.2);
-}
-.card:hover{
-    cursor: pointer;
-}
-.banner:hover{
-    cursor: pointer;
-}
-.card-height{
-    height: 300px;
-}
-.main-card{
-    min-height: 600px !important;
-}
-.items img{
+.card img,
+.card > .card-body {
   transition: all 0.5s;
 }
-.items img:hover{
+.card:hover img {
+  transform: scale(1.05);
+}
+.card-body:hover {
+  background-color: rgba(0, 0, 0, 0.2);
+}
+.card:hover {
+  cursor: pointer;
+}
+.banner:hover {
+  cursor: pointer;
+}
+.card-height {
+  height: 300px;
+}
+.main-card {
+  min-height: 600px !important;
+}
+.items img {
+  transition: all 0.5s;
+}
+.items img:hover {
   transform: scale(1.1);
   cursor: pointer;
 }
-.item-icon{
+.item-icon {
   font-size: 56px;
 }
-.items-options > .row > div:hover{
+.items-options > .row > div:hover {
   cursor: pointer;
 }
-.items-options > .row > div:hover span{
+.items-options > .row > div:hover span {
   border-bottom: 1px solid black;
 }
-.team-card{
+.team-card {
   min-height: 160px;
 }
-.team-card:hover img{
+.team-card:hover img {
   transform: none !important;
 }
-.team-card:hover > .team-card-des{
+.team-card:hover > .team-card-des {
   background-color: rgba(0, 0, 0, 0.2) !important;
   cursor: pointer;
 }
-.team-card:hover > .team-card-des p{
+.team-card:hover > .team-card-des p {
   color: white !important;
 }
-.footer-socials > ul:first-child li a:hover{
+.footer-socials > ul:first-child li a:hover {
   background-color: white !important;
   cursor: pointer;
 }
-.footer-socials >ul:last-child:hover li:last-child{
+.footer-socials > ul:last-child:hover li:last-child {
   border-bottom: 1px solid black;
   cursor: pointer;
 }
-.footer-lists-main ul li:hover a{
+.footer-lists-main ul li:hover a {
   border-bottom: 1px solid black;
 }
-.accordion{
+.accordion {
   background-color: #dadcde !important;
 }
-.accordion-button:not(.collapsed){
+.accordion-button:not(.collapsed) {
   background-color: #dadcde;
   box-shadow: none !important;
 }
-.accordion-button{
+.accordion-button {
   background-color: #dadcde;
   box-shadow: none !important;
 }
-.accordion-body,.accordion-item{
+.accordion-body,
+.accordion-item {
   background-color: #dadcde !important;
 }
-
+.accordion-button:not(.collapsed) {
+  color: black;
+}
+.footer-copyright > li > ul > li > a:hover{
+  border-bottom: 1px solid rgba(0, 0, 0, 0.5);
+}
 @media only screen and (max-width: 992px) {
   .show-submenu {
     height: calc(100vh - 100px) !important;
@@ -105,10 +112,15 @@
   .main-slider {
     height: 120vh !important;
   }
-  .card{
+  .card {
     height: 420px !important;
   }
-  .card > img{
+  .card > img {
     height: 80% !important;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .team-card {
+    min-height: 240px;
   }
 }
