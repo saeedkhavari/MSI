@@ -5,6 +5,9 @@
   text-decoration: none !important;
   list-style: none;
 }
+body > img{
+  cursor: pointer;
+}
 .main-slider {
   height: 450px;
 }
