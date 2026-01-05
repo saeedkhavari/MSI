@@ -94,6 +94,21 @@
 .footer-copyright > li > ul > li > a:hover{
   border-bottom: 1px solid rgba(0, 0, 0, 0.5);
 }
+.main-card .main-card-media{
+  height: 500px !important;
+  background-image: url('../assets/images/aiot\ \(7\).jpg');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.main-card div:last-child{
+  height: 100px !important;
+  transition: all 0.5s;
+}
+.main-card > div:last-child:hover{
+  background-color: #dadcde !important;
+  cursor: pointer;
+}
 @media only screen and (max-width: 992px) {
   .show-submenu {
     height: calc(100vh - 100px) !important;
