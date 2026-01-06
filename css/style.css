@@ -112,6 +112,52 @@ body > img{
   background-color: #dadcde !important;
   cursor: pointer;
 }
+#faq-chat{
+    width: 448px;
+    height: 656px;
+    top: 5%;
+    right: 2%;
+}
+#top{
+    height: 8%;
+    background-color: #808080;
+}
+#main{
+    height: 80%;
+    background-color: #e9e9e9;
+}
+#bottom{
+    height: 12%;
+    background-color: #808080;
+}
+#main div:first-child img{
+    width: 48px;
+}
+#minus,#expand,#dots,#question{
+  cursor: pointer;
+}
+#question-modal,#dots-modal{
+  background-color: #cccccc;
+}
+#chevron-up, #chevron-up-dots,#menu-icon{
+  cursor: pointer;
+}
+#dots-modal > div{
+  cursor: pointer;
+  transition: all 0.5s;
+}
+#dots-modal > div:hover p, #dots-modal > div:hover i{
+  color: red;
+}
+#menu-modal{
+  background-color: #cccccc !important;
+}
+#menu-modal > .row > div:hover{
+  cursor: pointer;
+}
+#menu-modal > .row > div:hover > span{
+  color: #dc3545;
+}
 @media only screen and (max-width: 992px) {
   .show-submenu {
     height: calc(100vh - 100px) !important;

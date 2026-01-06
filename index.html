@@ -17,7 +17,186 @@
     <title>Document</title>
   </head>
   <body>
-    <img id="need-help-icon" src="assets/images/need-help.webp" alt="need-help" class="position-fixed bottom-0 end-0 p-2 z-3">
+    <img
+      id="need-help-icon"
+      src="assets/images/need-help.webp"
+      alt="need-help"
+      class="position-fixed bottom-0 end-0 p-2 z-3"
+    />
+    <div
+      id="faq-chat"
+      class="rounded-2 d-flex flex-column overflow-hidden position-fixed z-3 d-none"
+    >
+      <div
+        id="top"
+        class="d-flex align-items-center justify-content-between py-2 px-3 position-relative"
+      >
+        <div class="d-flex gap-1 align-items-center">
+          <span class="text-white">MSI AI Assistant</span>
+          <span
+            class="text-black fw-light p-1 rounded-2 bg-secondary bg-opacity-50"
+            >BETA</span
+          >
+          <i
+            id="question"
+            class="bx bx-question-mark text-white text-opacity-75"
+            class="text-white text-opacity-50"
+          ></i>
+        </div>
+        <div class="d-flex gap-1">
+          <i class="bx bx-dots-vertical-rounded text-white" id="dots"></i>
+          <i class="bx bx-expand text-white" id="expand"></i>
+          <i class="bx bx-minus text-white" id="minus"></i>
+        </div>
+        <div
+          id="question-modal"
+          class="question-modal w-100 position-absolute top-100 start-0 d-flex flex-column py-3 px-4 gap-2 rounded-bottom-3 d-none"
+        >
+          <div class="d-flex align-items-center gap-2">
+            <i class="bx bx-error-alt text-black bg-transparent fs-4"></i>
+            <span class="fs-6 fw-bold">AI Assistant Usage Notes</span>
+          </div>
+          <p>
+            Hi, I'm your AI assistant, Lucky! I can currently help you with
+            common questions about MSI products, including purchase advice, spec
+            comparisons, and technical support. However, please note that the
+            official website's information should be considered final. My
+            responses may sometimes be incomplete or incorrect, but I'm
+            constantly learning to be smarter with every conversation. Thank you
+            for using my services. I look forward to helping you more!
+          </p>
+          <i
+            id="chevron-up"
+            class="bx bx-chevron-up fs-3 text-center w-100"
+          ></i>
+        </div>
+        <div
+          id="dots-modal"
+          class="w-100 position-absolute top-100 start-0 d-flex flex-column py-3 px-4 gap-2 rounded-bottom-3 d-none"
+        >
+          <div
+            class="w-100 d-flex align-items-center justify-content-start gap-2"
+          >
+            <i class="bx bx-plus"></i>
+            <p class="my-0">Start New Chat</p>
+          </div>
+          <div
+            class="w-100 d-flex align-items-center justify-content-start gap-2"
+          >
+            <i class="bx bx-edit"></i>
+            <p class="my-0">Feedback on Your Experience</p>
+          </div>
+          <div
+            class="w-100 d-flex align-items-center justify-content-start gap-2"
+          >
+            <i class="bx bx-check-shield"></i>
+            <p class="my-0">Privacy and Terms of Use</p>
+          </div>
+          <i
+            id="chevron-up-dots"
+            class="bx bx-chevron-up fs-3 text-center w-100 mt-2"
+          ></i>
+        </div>
+      </div>
+      <div id="main" class="d-flex flex-column p-3 gap-2">
+        <div class="d-flex gap-3 justify-content-start align-items-start">
+          <img
+            src="assets/images/imgi_40_default.webp"
+            alt=""
+            class="rounded-circle"
+          />
+          <div class="bg-white p-3 rounded-2 w-75">
+            Hi, I’m Lucky, your AI assistant for the MSI official website. It’s
+            a pleasure to assist you!☺️ Feel free to ask me about product
+            information, model selection, or support services! What can I help
+            you with today?
+          </div>
+        </div>
+        <div class="d-flex gap-2">
+          <ul
+            class="px-0 py-3 bg-white rounded-2 d-flex flex-column gap-2 w-50"
+          >
+            <li class="title d-flex align-items-center gap-2 px-2">
+              <i class="bx bx-like fs-3 text-danger"></i>
+              <span class="fw-bold">Product <br />Recommendations?</span>
+            </li>
+            <li class="border-bottom border-1">
+              <span class="px-3">Lorem, ipsum.</span>
+            </li>
+            <li class="border-bottom border-1">
+              <span class="px-3">Lorem, ipsum.</span>
+            </li>
+            <li class="border-bottom border-1">
+              <span class="px-3">Lorem, ipsum.</span>
+            </li>
+            <li class="border-bottom border-1">
+              <span class="px-3">Lorem, ipsum.</span>
+            </li>
+            <li><span class="px-3">Lorem, ipsum.</span></li>
+          </ul>
+          <ul
+            class="px-0 py-3 bg-white rounded-2 d-flex flex-column gap-2 w-50"
+          >
+            <li class="title d-flex align-items-center gap-2 px-2">
+              <i class="bx bx-like fs-3 text-danger"></i>
+              <span class="fw-bold">Product Support<br />Service</span>
+            </li>
+            <li class="border-bottom border-1">
+              <span class="px-3">Lorem, ipsum.</span>
+            </li>
+            <li class="border-bottom border-1">
+              <span class="px-3">Lorem, ipsum.</span>
+            </li>
+            <li class="border-bottom border-1">
+              <span class="px-3">Lorem, ipsum.</span>
+            </li>
+            <li class="border-bottom border-1">
+              <span class="px-3">Lorem, ipsum.</span>
+            </li>
+            <li><span class="px-3">Lorem, ipsum.</span></li>
+          </ul>
+        </div>
+      </div>
+      <div
+        id="bottom"
+        class="d-flex px-2 align-items-center justify-content-start gap-2 position-relative"
+      >
+        <i class="bx bx-menu fs-3 text-white" id="menu-icon"></i>
+        <form action="" class="w-100 d-flex gap-2">
+          <input
+            class="w-100 px-2 py-1 rounded-2 border-0"
+            type="text"
+            placeholder="Please ask your question "
+          />
+          <button class="border-0 bg-danger p-1 rounded-2" type="submit">
+            <i class="bx bx-send fs-4 text-white"></i>
+          </button>
+        </form>
+        <div
+          id="menu-modal"
+          class="position-absolute w-100 bottom-100 start-0 container px-5 py-3 rounded-top-2 d-none"
+        >
+          <div class="row">
+            <div class="col-6 p-2 d-flex flex-column justify-content-center align-items-center gap-2 border border-1 border-secondary border-top-0 border-start-0">
+              <i class="bx bx-shopping-bag fs-4 text-danger"></i>
+              <span>Promotions</span>
+            </div>
+            <div class="col-6 p-2 d-flex flex-column justify-content-center align-items-center gap-2">
+              <i class='bx bxs-hand fs-4 text-danger' ></i>
+              <span>Support</span>
+            </div>
+            <div class="col-6 p-2 d-flex flex-column justify-content-center align-items-center gap-2">
+              <i class='bx bx-location-plus fs-4 text-danger'></i>
+              <span>Promotions</span>
+            </div>
+            <div class="col-6 p-2 d-flex flex-column justify-content-center align-items-center gap-2 border border-1 border-secondary border-bottom-0 border-end-0">
+              <i class="bx bx-support fs-4 text-danger"></i>
+              <span>Promotions</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
     <!-- start header section  -->
     <header>
       <!-- start nav section  -->
@@ -199,7 +378,7 @@
           data-bs-slide="prev"
         >
           <span
-            class="carousel-control-prev-icon py-5 bg-secondary "
+            class="carousel-control-prev-icon py-5 bg-secondary"
             aria-hidden="true"
           ></span>
           <span class="visually-hidden">Previous</span>
@@ -299,7 +478,9 @@
           class="main-card w-25 h-100 bg-primary d-flex flex-column gap-0 position-relative"
         >
           <div class="main-card-media w-100 h-75"></div>
-          <div class="w-100 position-absolute bottom-0 start-0 d-flex flex-column justify-content-center align-items-start px-4 bg-white">
+          <div
+            class="w-100 position-absolute bottom-0 start-0 d-flex flex-column justify-content-center align-items-start px-4 bg-white"
+          >
             <p class="card-text text-black fw-bold text-start mb-2">
               Lorem ipsum dolor sit
             </p>
